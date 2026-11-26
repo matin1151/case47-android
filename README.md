@@ -6,7 +6,9 @@ The first case is free. The app opens on detective Farhad Kavian's desk, where p
 
 ## Current state
 
-Version **0.5.3** is a playable test build, not a Café Bazaar release. It includes:
+Version **0.5.3** is a playable test build. The game has since been published on Café Bazaar as **com.bidrano.kavian**: https://cafebazaar.ir/app/com.bidrano.kavian
+
+The test build includes:
 
 - 16 pieces of evidence, 23 interview questions, three contradictions, five deductions, and three competing hypotheses that require both an interpretation and supporting evidence.
 - Two report outcomes, retry without losing evidence, optional deduction hints, and an actionable next lead.
@@ -20,7 +22,7 @@ The story and interface are in Persian. The technical documents in `docs/` are a
 
 Build `dist/Case47-0.5.3-test.apk` using the instructions below, or obtain that test APK separately from the project owner. The `dist/` directory and signing key are intentionally excluded from Git.
 
-The APK requires **Android 8.0 (API 26) or newer**. Once installed, gameplay needs no internet connection. The app requests no internet, microphone, contacts, or personal-file permissions. Its test signing key is unsuitable for store publication.
+The test APK requires **Android 8.0 (API 26) or newer**. Once installed, gameplay needs no internet connection. The app requests no internet, microphone, contacts, or personal-file permissions. This test APK uses a test signing key and is not the store-distributed release.
 
 Progress is stored on the device. Clearing app data or uninstalling the app removes that local save; export it from settings first if you need to keep it. Updating with the same application ID and signing key should preserve app data.
 
@@ -57,7 +59,7 @@ See [`docs/ANDROID.md`](docs/ANDROID.md) for signing and release considerations,
 
 Automated tests cover the full playable route, wrong and correct reports, save recovery, offline browser play, audio state, the new hypotheses, and layouts from 320 to 1280 pixels wide. The APK has been built and its manifest, alignment, and v2/v3 signatures checked. **Installation and play on a physical Android phone have not yet been verified.**
 
-Before a store release, the owner still needs a final application ID, a release signing key, device testing, store assets and policy review. Café Bazaar in-app billing for future cases has not been connected or tested. The application ID is com.bidrano.kavian. The current build still uses a test signing key; a production signing key has not been created.
+The published package ID is `com.bidrano.kavian`. The repository's test APK and the Café Bazaar release are separate builds. Café Bazaar in-app billing for future cases has not been connected or tested.
 
 ## Recent changes
 
